@@ -11,13 +11,13 @@ Buscando ativamente uma oportunidade de estágio em João Pessoa para aplicar e 
 
 ###  Experiências
 
-* **Desenvolvedor Backend (Projeto de Extensão) @ Fábrica de Software**
+* **Desenvolvedor Backend (Projeto de Extensão) Fábrica de Software**
     * Trabalhei no desenvolvimento de aplicações back-end utilizando Python, Django e SQL.
     * Participei de um projeto de extensão onde desenvolvi minha primeira API RESTful com Django.
 
 ###  Formação
 
-* **Análise e Desenvolvimento de Sistemas** (Cursando - 2º Período)
+* **Cursando Análise e Desenvolvimento de Sistemas** 
 
 ---
 
